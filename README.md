@@ -8,4 +8,3 @@
 - [**nox**](https://noxterminal.app) — minimalistic, fast, native terminal for macOS, built in Rust with GPUI. A host for AI coding agents 🤖.
 - [**kayet**](https://getkayet.app) — minimalistic text editor for macOS, built in Rust & Tauri.
 - [**jrs**](https://getjrs.dev) — simple, fast JVM build system, written in Rust. [Faster than Gradle daemon](https://getjrs.dev/benchmarks/) ⚡️.
-- **undisclosed** — more secret projects in the works 😎. Details will be released later.
