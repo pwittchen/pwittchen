@@ -7,5 +7,5 @@
 - [**zora**](https://zoramail.app/) — native macOS email client for Gmail & IMAP, built in Rust & Tauri.
 - [**nox**](https://noxterminal.app) — minimalistic, fast, native terminal for macOS, built in Rust with GPUI. A host for AI coding agents 🤖.
 - [**kayet**](https://getkayet.app) — minimalistic text editor for macOS, built in Rust & Tauri.
-- [**nodio**](https://github.com/pwittchen/nodio) - minimalistic note taking app for macOS, build in Rust & Tauri 
+- [**nodio**](https://github.com/pwittchen/nodio) - minimalistic note taking app for macOS (simple alternative to Notion and Obsidian), build in Rust & Tauri 
 - [**jrs**](https://getjrs.dev) — simple, fast JVM build system, written in Rust. [Faster than Gradle daemon](https://getjrs.dev/benchmarks/) ⚡️.
