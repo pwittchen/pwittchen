@@ -2,4 +2,4 @@
 
 👉 **Find me online:** [Website](https://wittchen.io/) · [LinkedIn](https://www.linkedin.com/in/pwittchen/) · [Stack Overflow](https://stackoverflow.com/users/1150795/piotr-wittchen) · [Google Play](https://play.google.com/store/apps/dev?id=7269544076898428056) · [Product Hunt](https://www.producthunt.com/@piotr_wittchen) · [X](https://x.com/piotr_wittchen)
 
-💻 **What I'm currently working on:** [zora](https://zoramail.app) · [nox](https://noxterminal.app) · [kayet](https://getkayet.app) · [horin](https://horin.app) · [nodio](https://getnodio.app) · [jrs](https://getjrs.dev) · [varun.surf](https://varun.surf)
+💻 **What I'm currently working on:** [zora](https://zoramail.app) · [nox](https://noxterminal.app) · [kayet](https://getkayet.app) · [horin](https://horin.app) · [nodio](https://getnodio.app) · [jrs](https://getjrs.dev) · [aictl](https://aictl.app/) · [varun.surf](https://varun.surf)
