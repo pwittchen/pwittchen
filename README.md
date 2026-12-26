@@ -2,6 +2,6 @@
 
 **find me online:** [Website](https://wittchen.io/) · [LinkedIn](https://www.linkedin.com/in/pwittchen/) · [Stack Overflow](https://stackoverflow.com/users/pwittchen) · [Google Play](https://play.google.com/store/apps/dev?id=7269544076898428056) · [Product Hunt](https://www.producthunt.com/@piotr_wittchen) · [X](https://x.com/piotr_wittchen)
 
-**my indie product:** [**zora**](https://zoramail.app), a paid email app for macOS I build on my own.
+**my indie product:** [**zora**](https://zoramail.app), a paid email app for macOS I build on my own
 
 → [**work with me**](https://wittchen.io/work-with-me/)
